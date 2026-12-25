@@ -1,0 +1,28 @@
+@font-face{font-family:Nunito;src:url(nunito.ttf);font-weight:200 1000;font-display:swap}
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--zemin:#eef7fc;--gok:linear-gradient(#58bdf3,#9edcf8 45%,#eef7fc);--kart:#fff;--yazi:#17324d;--soluk:#4a6178;--cizgi:#d5e6f0;--bag:#1359ab;--ustyazi:#17324d}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1e2d;--gok:linear-gradient(#1d4a72,#163350 50%,#0f1e2d);--kart:#1a2d40;--yazi:#eaf3fa;--soluk:#a9bccd;--cizgi:#2d4358;--bag:#8cc8ff;--ustyazi:#eaf3fa}}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:500 17px/1.6 Nunito,-apple-system,sans-serif}
+.gok{background:var(--gok);color:var(--ustyazi)}
+.en{max-width:720px;margin:0 auto;padding:0 18px}
+header{display:flex;align-items:center;gap:12px;padding:18px 0}
+header img{width:44px;height:44px;border-radius:11px}
+header a{color:inherit;font-weight:800;text-decoration:none;padding:10px 0}
+header .ad{flex:1;display:flex;align-items:center;gap:12px;font-size:20px;font-weight:900;padding:0}
+a{color:var(--bag);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:3px solid #ffb914;outline-offset:3px;border-radius:6px}
+h1{font-size:clamp(32px,8vw,44px);line-height:1.12;font-weight:900;margin:14px 0 10px;text-wrap:balance}
+h2{font-size:22px;line-height:1.3;font-weight:900;margin:0 0 10px}
+h3{font-size:18px;font-weight:800;margin:18px 0 4px}
+.giris{font-size:19px;font-weight:700;margin:0;max-width:34em}
+.tarih{font-weight:800;margin:0 0 8px}
+.ada{display:block;width:min(100%,430px);height:auto;margin:4px auto -34px}
+main{padding:0 0 48px}
+main.metin{padding-top:20px}
+section{background:var(--kart);border-radius:26px;padding:24px 22px;margin-top:16px}
+p{margin:0 0 14px}ul{margin:0 0 14px;padding-left:20px}li{margin-bottom:9px}
+section>:last-child,li:last-child{margin-bottom:0}
+footer{border-top:1px solid var(--cizgi);padding:20px 0 40px;color:var(--soluk);display:flex;flex-wrap:wrap;gap:6px 20px;font-weight:700}
+@media(min-width:700px){section{padding:28px 32px}}
+@media print{body,.gok,section{background:#fff;color:#000}section{padding:0}}
